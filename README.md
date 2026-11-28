@@ -18,7 +18,7 @@ As an Admin, you can add a doctor's email.
 
 BackEnd: Firebase .
 
-FrontEnd: Angular JS,Primeng Library,css.
+FrontEnd: Angular, PrimeNG, Angular Material, CSS.
 
 Database: Firestore.
 
